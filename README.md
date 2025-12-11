@@ -11,6 +11,7 @@ click [All exercises](https://programming-25.mooc.fi/all-exercises)
 ## Course Contents
 
 Part 1:
+
 1. Getting started
 <ol style="list-style-type: lower-roman;">
     <li>Programming exercise: Emoticon</li>
