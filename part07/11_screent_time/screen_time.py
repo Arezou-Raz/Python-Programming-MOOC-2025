@@ -1,3 +1,4 @@
+
 from datetime import datetime, timedelta
 
 if True:
@@ -37,4 +38,4 @@ with open(filename, 'w') as file:
     file.write(f'Total minutes: {total_time}\n')
     file.write(f'Average minutes: {total_time/len(times)}\n')
     for index, day in enumerate(days):
-        file.write(f'{day}: {times[index][0]}
+        file.write(f'{day}: {times[index][0]}/{times[index][1]}/{times[index][2]}\n')
