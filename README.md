@@ -8,6 +8,7 @@ click [All exercises](https://programming-25.mooc.fi/all-exercises)
 
 Course Contents:
 Part 1:
+
 1. Getting started
     i.Programming exercise: Emoticon
     ii.Programming exercise: Fix the code: Seven Brothers
