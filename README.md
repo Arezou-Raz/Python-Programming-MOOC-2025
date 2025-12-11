@@ -17,12 +17,15 @@ Part 1:
         <li>Programming exercise: Minutes in a year</li>
         <li>Programming exercise: Print some code</li>
     </ol>
-2.Information from the user
-    i.Programming exercise: Name twice
-    ii.Programming exercise: Name and exclamation marks
-    iii.Programming exercise: Name and address
-    iv.Programming exercise: Fix the code: Utterances
-    v.Programming exercise: Story
+    
+2. Information from the user
+    <ol style="list-style-type: lower-roman;">
+        <li>Programming exercise: Name twice</li>
+        <li>Programming exercise: Name and exclamation marks</li>
+        <li>Programming exercise: Name and address</li>
+        <li>Programming exercise: Fix the code: Utterances</li>
+        <li>Programming exercise: Story</li>
+    </ol>
     
 3.More about variables
     i.Quiz: Background information
