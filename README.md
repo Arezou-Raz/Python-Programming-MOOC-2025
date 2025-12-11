@@ -1,8 +1,6 @@
-Welcome to my repository for Python Programming 1 MOOC University of Helsinki.
-
-Click [Here](https://programming-25.mooc.fi/) to find the **Python Programming MOOC 2025** website, which provides questions built on  .
-This is the first part of the University of Helsinki’s free massive open online course (MOOC) on Python Programming. The course is split up into two individual courses: 
-Introduction to Programming and Advanced Course in Programming. Each course consists of seven parts, each with its own exercise set.
+Python Programming MOOC 2025 - Solutions Repository
+This repository documents my personal solutions for Part I of the [University of Helsinki's free massive open online course (MOOC) on Python Programming](https://programming-25.mooc.fi/). 
+The MOOC is split into two courses: Introduction to Programming* (Part I) and Advanced Course in Programming (Part II). Each course contains seven sections with corresponding exercises.
 
 We'll look at the following chapters:
 
