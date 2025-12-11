@@ -6,20 +6,22 @@ We'll look at the following chapters:
 
 click [All exercises](https://programming-25.mooc.fi/all-exercises)
 
+
 ## Course Contents
 
 Part 1:
+
 1. Getting started
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Emoticon</li>
         <li>Programming exercise: Fix the code: Seven Brothers</li>
         <li>Programming exercise: Row, Row, Row Your Boat</li>
         <li>Programming exercise: Minutes in a year</li>
         <li>Programming exercise: Print some code</li>
     </ol>
-    
+
 2. Information from the user
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Name twice</li>
         <li>Programming exercise: Name and exclamation marks</li>
         <li>Programming exercise: Name and address</li>
@@ -28,7 +30,7 @@ Part 1:
     </ol>
 
 3. More about variables
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Quiz: Background information</li>
         <li>Programming exercise: Extra space</li>
         <li>Programming exercise: Arithmetics</li>
@@ -36,7 +38,7 @@ Part 1:
     </ol>
 
 4. Arithmetic operations
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Times five</li>
         <li>Programming exercise: Name and age</li>
         <li>Programming exercise: Seconds in a day</li>
@@ -48,7 +50,7 @@ Part 1:
     </ol>
 
 5. Conditional statements
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Orwell</li>
         <li>Programming exercise: Absolute value</li>
         <li>Programming exercise: Soup or no soup</li>
@@ -67,14 +69,14 @@ Part 1:
 Part 2:
 
 1. Programming terminology
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Fix the syntax</li>
         <li>Programming exercise: Number of characters</li>
         <li>Programming exercise: Typecasting</li>
     </ol>
 
 2. More conditionals
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Age of maturity</li>
         <li>Programming exercise: Greater than or equal to</li>
         <li>Programming exercise: The elder</li>
@@ -82,7 +84,7 @@ Part 2:
     </ol>
 
 3. Combining conditions
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Age check</li>
         <li>Programming exercise: Nephews</li>
         <li>Programming exercise: Grades and points</li>
@@ -93,7 +95,7 @@ Part 2:
     </ol>
 
 4. Simple loops
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Shall we continue?</li>
         <li>Programming exercise: Input validation</li>
         <li>Programming exercise: Fix the code: Countdown</li>
@@ -110,7 +112,7 @@ Part 2:
 Part 3:
 
 1. Loops with conditions
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Print numbers</li>
         <li>Programming exercise: Fix the code: Countdown</li>
         <li>Programming exercise: Numbers</li>
@@ -121,7 +123,7 @@ Part 3:
     </ol>
 
 2. Working with strings
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: String multiplied</li>
         <li>Programming exercise: The longer string</li>
         <li>Programming exercise: End to beginning</li>
@@ -140,7 +142,7 @@ Part 3:
     </ol>
 
 3. More loops
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Multiplication</li>
         <li>Programming exercise: First letters of words</li>
         <li>Programming exercise: Factorial</li>
@@ -149,7 +151,7 @@ Part 3:
     </ol>
 
 4. Defining functions
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Seven Brothers</li>
         <li>Programming exercise: The first character</li>
         <li>Programming exercise: Mean</li>
@@ -165,12 +167,12 @@ Part 3:
 Part 4:
 
 1. The Visual Studio Code editor, Python interpreter and built-in debugging tool
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Hello Visual Studio Code</li>
     </ol>
 
 2. More functions
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Line</li>
         <li>Programming exercise: A box of hashes</li>
         <li>Programming exercise: A square of hashes</li>
@@ -184,7 +186,7 @@ Part 4:
     </ol>
 
 3. Lists
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Change the value of an item</li>
         <li>Programming exercise: Add items to a list</li>
         <li>Programming exercise: Addition and removal</li>
@@ -196,7 +198,7 @@ Part 4:
     </ol>
 
 4. Definite iteration
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Star-studded</li>
         <li>Programming exercise: From negative to positive</li>
         <li>Programming exercise: List of stars</li>
@@ -212,12 +214,12 @@ Part 4:
     </ol>
 
 5. Print statement formatting
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Integers to strings</li>
     </ol>
 
 6. More strings and lists
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Everything reversed</li>
         <li>Programming exercise: Most common character</li>
         <li>Programming exercise: No vowels allowed</li>
@@ -232,7 +234,7 @@ Part 4:
 Part 5:
 
 1. More lists
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: The longest string</li>
         <li>Programming exercise: Number of matching elements</li>
         <li>Programming exercise: Go</li>
@@ -243,7 +245,7 @@ Part 5:
     </ol>
 
 2. References
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Items multiplied by two</li>
         <li>Programming exercise: Remove the smallest</li>
         <li>Programming exercise: Sudoku: print out the grid and add a number</li>
@@ -253,7 +255,7 @@ Part 5:
     </ol>
 
 3. Dictionary
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Times ten</li>
         <li>Programming exercise: Factorials</li>
         <li>Programming exercise: Histogram</li>
@@ -266,7 +268,7 @@ Part 5:
     </ol>
 
 4. Tuple
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Create a tuple</li>
         <li>Programming exercise: The oldest person</li>
         <li>Programming exercise: Older people</li>
@@ -280,7 +282,7 @@ Part 5:
 Part 6:
 
 1. Reading files
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Largest number</li>
         <li>Programming exercise: Fruit market</li>
         <li>Programming exercise: Matrix</li>
@@ -293,7 +295,7 @@ Part 6:
     </ol>
 
 2. Writing files
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Inscription</li>
         <li>Programming exercise: Diary</li>
         <li>Programming exercise: Filtering the contents of a file</li>
@@ -304,7 +306,7 @@ Part 6:
     </ol>
 
 3. Handling errors
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Reading input</li>
         <li>Programming exercise: Parameter validation</li>
         <li>Programming exercise: Incorrect lottery numbers</li>
@@ -317,14 +319,14 @@ Part 6:
 Part 7:
 
 1. Modules
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Hypotenuse</li>
         <li>Programming exercise: Special characters</li>
         <li>Programming exercise: Fractions</li>
     </ol>
 
 2. Randomness
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Lottery numbers</li>
         <li>Programming exercise: Password generator, part 1</li>
         <li>Programming exercise: Password generator, part 2</li>
@@ -333,14 +335,14 @@ Part 7:
     </ol>
 
 3. Times and dates
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: How old</li>
         <li>Programming exercise: Valid PIC?</li>
         <li>Programming exercise: Screen time</li>
     </ol>
 
 4. Data processing
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Handling JSON files</li>
         <li>Programming exercise: Course statistics</li>
         <li>Programming exercise: Who cheated</li>
@@ -349,16 +351,17 @@ Part 7:
     </ol>
 
 5. Creating your own modules
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: String helper</li>
         <li>Quiz: Loppukysely, osa 7</li>
     </ol>
 
 6. More Python features
-    <ol style="list-style-type: lower-roman;">
+    <ol style="list-style-type: lower-roman; padding-left: 20px;">
         <li>Programming exercise: Your own programming language</li>
         <li>Quiz: Course Feedback</li>
     </ol>
+
 
 
 
