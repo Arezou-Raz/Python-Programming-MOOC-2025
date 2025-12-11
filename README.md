@@ -27,10 +27,6 @@ Part 1:
         <li>Programming exercise: Story</li>
     </ol>
 
-## Course Contents
-
-Part 1:
-
 3. More about variables
     <ol style="list-style-type: lower-roman;">
         <li>Quiz: Background information</li>
