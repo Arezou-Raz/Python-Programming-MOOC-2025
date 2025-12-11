@@ -5,6 +5,7 @@ The MOOC is split into two courses: Introduction to Programming* (Part I) and Ad
 We'll look at the following chapters:
 
 click [All exercises](https://programming-25.mooc.fi/all-exercises)
+
 Course Contents:
 Part 1:
 1.Getting started
