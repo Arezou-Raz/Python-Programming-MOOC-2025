@@ -12,7 +12,6 @@ click [All exercises](https://programming-25.mooc.fi/all-exercises)
 
 Part 1:
 1. Getting started
-Part 1:
 <ol style="list-style-type: lower-roman;">
     <li>Programming exercise: Emoticon</li>
     <li>Programming exercise: Fix the code: Seven Brothers</li>
