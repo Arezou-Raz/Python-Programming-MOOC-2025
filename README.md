@@ -6,6 +6,17 @@ We'll look at the following chapters:
 
 click [All exercises](https://programming-25.mooc.fi/all-exercises)
 
+
+
+
+1. Getting started
+<ol style="list-style-type: lower-roman;">
+    <li>Programming exercise: Emoticon</li>
+    <li>Programming exercise: Fix the code: Seven Brothers</li>
+    <li>Programming exercise: Row, Row, Row Your Boat</li>
+    <li>Programming exercise: Minutes in a year</li>
+    <li>Programming exercise: Print some code</li>
+</ol>
 Course Contents:
 Part 1:
 
