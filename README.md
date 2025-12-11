@@ -8,7 +8,9 @@ click [All exercises](https://programming-25.mooc.fi/all-exercises)
 
 
 
+## Course Contents
 
+Part 1:
 1. Getting started
 Part 1:
 <ol style="list-style-type: lower-roman;">
@@ -18,15 +20,6 @@ Part 1:
     <li>Programming exercise: Minutes in a year</li>
     <li>Programming exercise: Print some code</li>
 </ol>
-Course Contents:
-Part 1:
-
-1. Getting started
-    i.Programming exercise: Emoticon
-    ii.Programming exercise: Fix the code: Seven Brothers
-    iii.Programming exercise: Row, Row, Row Your Boat
-    iv.Programming exercise: Minutes in a year
-    v.Programming exercise: Print some code
 
 2.Information from the user
     i.Programming exercise: Name twice
